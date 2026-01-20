@@ -1,0 +1,21 @@
+# Endpoint Hardening & Security Checklist
+
+## Overview
+A toolkit and documentation to harden Windows and Linux endpoints by configuring firewalls, enforcing password policies, and disabling unnecessary services.
+
+## Objectives
+- Automate basic endpoint hardening steps.
+- Document security best practices for Windows/Linux.
+- Ensure compliance with basic security standards.
+
+## Skills Demonstrated
+- Endpoint security and hardening
+- Scripting for configuration automation
+- System administration for security
+- Security documentation practices
+
+## Tools & Technologies
+- Bash (Linux)
+- PowerShell (Windows)
+- Python (optional for automation scripts)
+- Documentation: Markdown / README
